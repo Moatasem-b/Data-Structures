@@ -1,0 +1,9 @@
+*.exe
+*.out
+*.o
+
+.vscode/
+.idea/
+bin/
+
+.DS_Store
