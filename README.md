@@ -29,6 +29,11 @@ A comprehensive collection of fundamental data structures implemented from scrat
 | **BFS & DFS** | Traversal Algorithms | Level-order (Queue) vs. Deep exploration (Stack/Recursion) |
 | **Dijkstra's Algorithm** | Shortest Path | **Greedy** optimization using Priority Queues |
 
+### Searching Algorithms
+| Algorithm | Target Structures | Execution / Strategy |
+| :--- | :--- | :--- |
+| **Binary Search** | Sorted Contiguous Containers (`std::vector`) | Logarithmic O(log n) divide-and-conquer search. Implemented in both iterative and recursive variants. |
+
 ---
 
 ## Deep Dive: Core Concepts Covered
@@ -43,3 +48,18 @@ Methods that modify data state (like `Stack::operator=`) are designed with the *
 
 ### 3. Generic Programming
 All data structures are implemented using C++ **templates**, allowing them to hold any data type (`Stack<int>`, `Stack<std::string>`, etc.).
+
+---
+
+## Getting Started
+
+### Prerequisites
+* A C++20 compliant compiler (GCC, or Clang)
+* CMake (Optional, for build automation)
+
+### Compilation Example
+To run the validation tests manually via terminal:
+```bash
+g++ -std=c++20 main.cpp -o test
+./test
+```
